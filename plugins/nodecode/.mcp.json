@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nodecode": {
+      "type": "http",
+      "url": "https://nodecode.ai/mcp"
+    }
+  }
+}

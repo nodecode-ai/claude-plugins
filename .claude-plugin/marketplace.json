@@ -1,0 +1,35 @@
+{
+  "name": "nodecode",
+  "owner": {
+    "name": "Foresight Labs",
+    "url": "https://nodecode.ai"
+  },
+  "metadata": {
+    "description": "Nodecode Cyber v1 and MCP plugins for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "nodecode",
+      "source": "./plugins/nodecode",
+      "description": "Connect Claude Code to Nodecode's stateless MCP server (https://nodecode.ai/mcp) and configure Cyber v1 (abliterated DeepSeek V4.1 Flash 1017, memory-only ZDR, $0.009/M cached input).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Foresight Labs",
+        "url": "https://nodecode.ai"
+      },
+      "homepage": "https://nodecode.ai/docs/cyber",
+      "license": "MIT",
+      "keywords": [
+        "nodecode",
+        "cyber-v1",
+        "deepseek",
+        "security",
+        "pentesting",
+        "zero-data-retention",
+        "mcp"
+      ],
+      "category": "security"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: cyber-v1
-description: Wire Nodecode Cyber v1 (native FP8 abliterated DeepSeek V4.1 Flash 1017, memory-only ZDR) into Claude Code, OpenAI/Anthropic SDKs, and security testing tools, or mint/refill an API key via Nodecode MCP.
+description: Wire Nodecode Cyber v1 (native FP8 abliterated DeepSeek V4.1 Flash 1214, memory-only ZDR) into Claude Code, OpenAI/Anthropic SDKs, and security testing tools, or mint/refill an API key via Nodecode MCP.
 ---
 
 # Nodecode Cyber v1 Skill
@@ -9,7 +9,7 @@ Use this skill when configuring **Nodecode Cyber v1** or using the hosted Nodeco
 
 ## Verified Endpoints & Specs
 
-- **Model ID:** `nodecode-cyber-v1` (native FP8 abliterated DeepSeek V4.1 Flash 1017)
+- **Model ID:** `nodecode-cyber-v1` (native FP8 abliterated DeepSeek V4.1 Flash 1214)
 - **Context / Max Output:** `1,048,576` tokens context / `131,072` tokens max output
 - **OpenAI-compatible Base URL:** `https://api.nodecode.ai/v1` (`/v1/chat/completions`, `/v1/responses`, `/v1/models`)
 - **Anthropic-compatible Base URL (Claude Code):** `https://api.nodecode.ai` (`/v1/messages`, set `ANTHROPIC_BASE_URL=https://api.nodecode.ai` without `/v1`)

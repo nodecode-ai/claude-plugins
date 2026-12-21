@@ -1,6 +1,6 @@
 # Nodecode Plugins for Claude Code & AI Assistants
 
-Connect Claude Code, Claude.ai, Claude Desktop, Codex, or Cursor to [Nodecode](https://nodecode.ai) via our hosted MCP server (`https://nodecode.ai/mcp`) and configure **Cyber v1** (`nodecode-cyber-v1`, native FP8 abliterated DeepSeek V4.1 Flash 1017 with memory-only zero data retention).
+Connect Claude Code, Claude.ai, Claude Desktop, Codex, or Cursor to [Nodecode](https://nodecode.ai) via our hosted MCP server (`https://nodecode.ai/mcp`) and configure **Cyber v1** (`nodecode-cyber-v1`, native FP8 abliterated DeepSeek V4.1 Flash 1214 with memory-only zero data retention).
 
 - **Documentation:** [nodecode.ai/docs/cyber](https://nodecode.ai/docs/cyber)
 - **Product & Pricing:** [nodecode.ai/cyber](https://nodecode.ai/cyber) · [nodecode.ai/pricing](https://nodecode.ai/pricing)

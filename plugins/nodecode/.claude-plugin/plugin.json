@@ -2,7 +2,7 @@
   "name": "nodecode",
   "displayName": "Nodecode",
   "description": "Connect Claude Code to Nodecode's hosted MCP server (https://nodecode.ai/mcp) and wire Cyber v1 (native FP8 abliterated DeepSeek V4.1 Flash 1214 with memory-only zero data retention).",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": {
     "name": "Foresight Labs",
     "url": "https://nodecode.ai"

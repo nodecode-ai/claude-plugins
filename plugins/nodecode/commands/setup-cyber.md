@@ -9,6 +9,8 @@ Configure this workspace to call **Nodecode Cyber v1** (`nodecode-cyber-v1`) usi
      - `ANTHROPIC_BASE_URL=https://api.nodecode.ai` (no `/v1` suffix)
      - `ANTHROPIC_AUTH_TOKEN=$NODECODE_API_KEY` (key prefix `sk-nc-...`)
      - `ANTHROPIC_MODEL=nodecode-cyber-v1`
+     - `CLAUDE_CODE_MAX_CONTEXT_TOKENS=1048576` (Claude Code does not know the model; without this it opens with "Model isn't recognized")
+     - `CLAUDE_CODE_AUTO_MODE_SERVER=0` (auto mode's server-side checks run only on Anthropic's API; without this the first tool call waits on a classifier billing notice until Enter)
    - **OpenAI Chat Completions / Responses:**
      - Base URL: `https://api.nodecode.ai/v1`
      - Model: `nodecode-cyber-v1`

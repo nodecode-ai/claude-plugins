@@ -1,0 +1,17 @@
+{
+  "name": "nodecode",
+  "owner": {
+    "name": "Foresight Labs",
+    "email": "hi@nodecode.ai"
+  },
+  "metadata": {
+    "description": "Nodecode Cyber v1 and MCP plugin for Cursor"
+  },
+  "plugins": [
+    {
+      "name": "nodecode",
+      "source": "./plugins/nodecode",
+      "description": "Connect Cursor to Nodecode's hosted MCP server: list models and live prices, create or top up an API key, and set up Cyber v1 (abliterated DeepSeek V4.1 Flash 1214) for security work in your project."
+    }
+  ]
+}

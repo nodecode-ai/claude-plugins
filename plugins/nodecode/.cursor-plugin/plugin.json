@@ -1,0 +1,26 @@
+{
+  "name": "nodecode",
+  "displayName": "Nodecode",
+  "description": "Connect Cursor to Nodecode's hosted MCP server: list models and live prices, create or top up an API key, and set up Cyber v1 (abliterated DeepSeek V4.1 Flash 1214) for security work in your project.",
+  "version": "1.0.2",
+  "author": {
+    "name": "Foresight Labs",
+    "email": "hi@nodecode.ai"
+  },
+  "homepage": "https://nodecode.ai/cyber",
+  "repository": "https://github.com/nodecode-ai/claude-plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "nodecode",
+    "cyber-v1",
+    "deepseek",
+    "security",
+    "pentesting",
+    "zero-data-retention",
+    "mcp"
+  ],
+  "category": "security",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
